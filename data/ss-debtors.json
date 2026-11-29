@@ -129513,6 +129513,14 @@
       "nif": 234443120
     },
     {
+      "name": "PEDRO MIGUEL MENDES MONTEIRO",
+      "step": {
+        "start": 7500,
+        "end": 25000
+      },
+      "nif": 234443138
+    },
+    {
       "name": "RAIMUNDO LUÍS PINTO DE MENDONÇA",
       "step": {
         "start": 7500,
@@ -137135,14 +137143,6 @@
         "end": 25000
       },
       "nif": 243157614
-    },
-    {
-      "name": "JOÃO NUNO MARTINS BARROSO",
-      "step": {
-        "start": 7500,
-        "end": 25000
-      },
-      "nif": 243164920
     },
     {
       "name": "FÁBIO RAFAEL DE JESUS JOANAZ",
@@ -189799,14 +189799,6 @@
         "end": 50000
       },
       "nif": 234346132
-    },
-    {
-      "name": "PEDRO MIGUEL MENDES MONTEIRO",
-      "step": {
-        "start": 25001,
-        "end": 50000
-      },
-      "nif": 234443138
     },
     {
       "name": "JOÃO GOMES FURTADO",
@@ -366931,14 +366923,6 @@
       "nipc": 508146186
     },
     {
-      "name": "ZONA D'ENSAIO, UNIPESSOAL LDA",
-      "step": {
-        "start": 10000,
-        "end": 50000
-      },
-      "nipc": 508146259
-    },
-    {
       "name": "IBERTÍTULO, UNIPESSOAL LDA - EM LIQUIDAÇÃO",
       "step": {
         "start": 10000,
@@ -395065,14 +395049,6 @@
         "end": 50000
       },
       "nipc": 509857221
-    },
-    {
-      "name": "ALTINO FERREIRA, UNIPESSOAL LDA",
-      "step": {
-        "start": 10000,
-        "end": 50000
-      },
-      "nipc": 509857485
     },
     {
       "name": "MOTIVOBASE CALÇADOS LDA",
@@ -450371,6 +450347,14 @@
       "nipc": 516383752
     },
     {
+      "name": "SUPERPEDESTRIAN PORTUGAL, UNIPESSOAL LDA",
+      "step": {
+        "start": 10000,
+        "end": 50000
+      },
+      "nipc": 516384317
+    },
+    {
       "name": "DANÇA DOS SÍMBOLOS - UNIPESSOAL LDA",
       "step": {
         "start": 10000,
@@ -458907,6 +458891,14 @@
       "nipc": 517286360
     },
     {
+      "name": "DISFRUTAKI, UNIPESSOAL LDA",
+      "step": {
+        "start": 10000,
+        "end": 50000
+      },
+      "nipc": 517288621
+    },
+    {
       "name": "ADÁGIO CORAJOSO - UNIPESSOAL LDA",
       "step": {
         "start": 10000,
@@ -462201,14 +462193,6 @@
         "end": 50000
       },
       "nipc": 517685930
-    },
-    {
-      "name": "VÉRTICE PREMIADO, UNIPESSOAL LDA",
-      "step": {
-        "start": 10000,
-        "end": 50000
-      },
-      "nipc": 517686643
     },
     {
       "name": "SAPIENTIDEIA - UNIPESSOAL LDA",
@@ -566683,5 +566667,5 @@
       "nipc": 516826646
     }
   ],
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-11-29"
 }
